@@ -1,0 +1,124 @@
+{
+  "id": "session_1775480001002_4qw6c8",
+  "status": "queries-prepared",
+  "createdAt": "2026-04-06T12:53:21.002Z",
+  "updatedAt": "2026-04-06T12:54:24.810Z",
+  "generationMode": "fast",
+  "theme": {
+    "label": "お墓じまい",
+    "source": "seed"
+  },
+  "themeSuggestions": [
+    {
+      "label": "お墓じまい法",
+      "category": "adjacent",
+      "reason": "お墓じまいに関する新たな研究テーマを探索するため"
+    },
+    {
+      "label": "地域おこしとお墓じまい",
+      "category": "related",
+      "reason": "地方の特有の習慣や制度について調査するため"
+    },
+    {
+      "label": "高齢者の葬儀費用対策",
+      "category": "pain-focused",
+      "reason": "高齢者がお墓じまいにかかる費用を軽減する方法を探求するため"
+    },
+    {
+      "label": "オンラインお墓じまいサービスの開発",
+      "category": "segment-specific",
+      "reason": "インターネットを通じたお墓じまいサービスに関する研究を行うため"
+    },
+    {
+      "label": "遺骨保存と処分の法的問題",
+      "category": "pain-focused",
+      "reason": "遺骨をどのように扱うべきかについての法的な問題を探求するため"
+    },
+    {
+      "label": "お墓じまいにおける環境への影響",
+      "category": "adjacent",
+      "reason": "自然との調和やリサイクルに関する新たな視点を探求するため"
+    }
+  ],
+  "selectedThemeSuggestion": {
+    "label": "遺骨保存と処分の法的問題",
+    "category": "pain-focused",
+    "reason": "遺骨をどのように扱うべきかについての法的な問題を探求するため"
+  },
+  "queryNote": "",
+  "queries": [
+    {
+      "platform": "google",
+      "text": "お墓じまい 法的問題",
+      "supportTerms": [
+        "どうすれば",
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "完全一致+inurl:お墓じまい+intitle:法的問題",
+      "intent": "情報収集",
+      "reason": "お墓じまいの法的問題について情報を集める"
+    },
+    {
+      "platform": "google",
+      "text": "遺骨保存と処分 法的問題",
+      "supportTerms": [
+        "どうすれば",
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "完全一致+inurl:遺骨保存と処分+intitle:法的問題",
+      "intent": "情報収集",
+      "reason": "遺骨保存と処分の法的問題について情報を集める"
+    },
+    {
+      "platform": "x",
+      "text": "お墓じまい 法的問題 面倒",
+      "supportTerms": [
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "min_retweets:10+lang:ja-min_faves:5",
+      "intent": "不満の拾い",
+      "reason": "お墓じまいの法的問題で面倒な点を拾う"
+    },
+    {
+      "platform": "x",
+      "text": "遺骨保存と処分 法的問題 面倒",
+      "supportTerms": [
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "min_retweets:10+lang:ja-min_faves:5",
+      "intent": "不満の拾い",
+      "reason": "遺骨保存と処分の法的問題で面倒な点を拾う"
+    },
+    {
+      "platform": "google",
+      "text": "お墓じまい 法的問題 解決方法",
+      "supportTerms": [
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "完全一致+inurl:お墓じまい+intitle:法的問題+inurl:解決方法",
+      "intent": "情報収集",
+      "reason": "お墓じまいの法的問題で解決方法について情報を集める"
+    },
+    {
+      "platform": "x",
+      "text": "遺骨保存と処分 法的問題 解決方法",
+      "supportTerms": [
+        "代替",
+        "乗り換え"
+      ],
+      "searchTactic": "min_retweets:10+lang:ja-min_faves:5",
+      "intent": "不満の拾い",
+      "reason": "遺骨保存と処分の法的問題で解決方法について情報を集める"
+    }
+  ],
+  "evidence": [],
+  "structuredFindings": [],
+  "scores": null,
+  "decision": null,
+  "lpHypothesis": null
+}

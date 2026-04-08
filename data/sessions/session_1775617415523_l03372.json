@@ -1,0 +1,57 @@
+{
+  "id": "session_1775617415523_l03372",
+  "status": "theme-selected",
+  "createdAt": "2026-04-08T03:03:35.523Z",
+  "updatedAt": "2026-04-08T03:06:03.240Z",
+  "generationMode": "thinking",
+  "theme": {
+    "label": "オンラインマーケティング戦略",
+    "source": "seed",
+    "note": "AIを使ってできるだけ効率的にやることは可能なはずだが、どこで人間のやることとの境界を作ろうかわからない"
+  },
+  "themeSuggestions": [
+    {
+      "label": "AIと人間の協働領域",
+      "category": "adjacent",
+      "reason": "AIの効率化の限界点と、人間固有の価値（戦略立案、共感など）の接点を探るため。"
+    },
+    {
+      "label": "パーソナルな信頼構築",
+      "category": "pain-focused",
+      "reason": "オンラインでの関係性構築における「本物らしさ」の担保は、現在のマーケティングの大きな課題であり、人間的な要素が求められる。"
+    },
+    {
+      "label": "ニッチな専門家コミュニティ",
+      "category": "segment-specific",
+      "reason": "コモディティ化する中で、特定の深い知識を持つ集団（専門家）が価値を見出す場や仕組みに焦点を当てる。"
+    },
+    {
+      "label": "コンテンツの感情的価値",
+      "category": "pain-focused",
+      "reason": "AI生成コンテンツのSEOや閲覧数の低さという課題から、機械では代替しにくい「感情への訴求」に特化する。"
+    },
+    {
+      "label": "情報フローの信頼性担保",
+      "category": "related",
+      "reason": "情報共有や共同作業の経験から、情報源やプロセス自体の「信頼性」を売りにする仕組み（認証、キュレーションなど）に繋げる。"
+    },
+    {
+      "label": "ローカルな体験のオンライン化",
+      "category": "adjacent",
+      "reason": "地域密着や実体験のノウハウを、オンラインで再現・販売する際の「人間味」の付与方法を考える。"
+    }
+  ],
+  "selectedThemeSuggestion": null,
+  "queryNote": "",
+  "queries": [],
+  "evidence": [],
+  "cleansedEvidence": null,
+  "structuredFindings": [],
+  "jobsToBeDone": [],
+  "causalHypotheses": [],
+  "scores": null,
+  "decision": null,
+  "valueProposition": null,
+  "lpHypothesis": null,
+  "marketFeedback": null
+}

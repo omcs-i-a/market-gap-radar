@@ -1,0 +1,207 @@
+{
+  "id": "session_1775437902774_10jgbz",
+  "status": "hypothesis-prepared",
+  "createdAt": "2026-04-06T01:11:42.774Z",
+  "updatedAt": "2026-04-06T01:25:58.080Z",
+  "theme": {
+    "label": "日常の習慣化",
+    "source": "seed"
+  },
+  "themeSuggestions": [
+    {
+      "label": "業務の属人化解消",
+      "category": "pain-focused",
+      "reason": "個人のスキルやノウハウが属人化し、不在時に業務が停滞する実務的な痛みは大きなボトルネック。"
+    },
+    {
+      "label": "情報決定の負荷軽減",
+      "category": "pain-focused",
+      "reason": "情報収集はできても、次に何をすべきか（意思決定）のプロセスで疲弊する痛みは普遍的。"
+    },
+    {
+      "label": "小規模な労務管理",
+      "category": "segment-specific",
+      "reason": "小規模事業者特有の、労務や契約など「面倒だけど避けて通れない」事務作業の痛み。"
+    },
+    {
+      "label": "学習と行動の接続",
+      "category": "adjacent",
+      "reason": "学んだ知識を、実際の日常行動やタスクに落とし込む際の「行動変容の壁」に着目できる。"
+    },
+    {
+      "label": "タスク切り替えコスト",
+      "category": "pain-focused",
+      "reason": "複数の役割（企画・経理・学習など）を担う中で、タスク間を移動する際の集中力の低下という具体的な痛み。"
+    },
+    {
+      "label": "共同成果物の権利",
+      "category": "pain-focused",
+      "reason": "共同作業において、誰の貢献をどう評価し、権利をどこに置くかという人間的・法的な摩擦点。"
+    }
+  ],
+  "selectedThemeSuggestion": {
+    "label": "情報決定の負荷軽減",
+    "category": "pain-focused",
+    "reason": "情報収集はできても、次に何をすべきか（意思決定）のプロセスで疲弊する痛みは普遍的。"
+  },
+  "queries": [
+    {
+      "platform": "google",
+      "text": "情報決定負荷軽減 代替",
+      "supportTerms": [
+        "ワークフロー",
+        "自動化",
+        "乗り換え",
+        "ツール比較"
+      ],
+      "searchTactic": "「代替」を含め、情報構造や比較検討の議論がされているページを抽出する。intitle:やcomparisonを活用し、既存システムからの乗り換えニーズを探る。",
+      "intent": "代替案の網羅的な調査",
+      "reason": "情報決定の負荷軽減という抽象的な課題に対し、具体的なツールの乗り換えや選択肢の比較検討を行っているユーザーの検索意図を捉えるため。"
+    },
+    {
+      "platform": "google",
+      "text": "intitle:「タスク切り替えコスト」 業務フロー 改善",
+      "supportTerms": [
+        "最小工数",
+        "仕組み化",
+        "摩擦",
+        "自動化"
+      ],
+      "searchTactic": "intitle:演算子を使用し、キーワードがタイトルに含まれている記事を抽出。これは、既に課題を言語化し、構造的な解決策を探っている層（企画・管理部門など）に有効。",
+      "intent": "課題の構造化と業界標準的な解決策の発見",
+      "reason": "タスク切り替えコストは明確な業務上のペインポイントであり、それを解決策の文脈で検索することで、導入検討フェーズにあるユーザーを狙うため。"
+    },
+    {
+      "platform": "google",
+      "text": "site:note.com 属人化 解消 「面倒」",
+      "supportTerms": [
+        "ナレッジ共有",
+        "仕組み",
+        "ローカルルール",
+        "可視化"
+      ],
+      "searchTactic": "site:指定で特定のプラットフォーム（一次情報や個人の実体験）に絞り、感情語と関連テーマを組み合わせる。具体的な「体験談」や「制約」に関する知見を集める。",
+      "intent": "現場レベルでの具体的な失敗談や回避策の収集",
+      "reason": "「面倒」という感情語を伴う属人化の事例を探ることで、どの部分の運用が最も非効率で、仕組み化されていない「穴」なのかを具体的に特定できるため。"
+    },
+    {
+      "platform": "x",
+      "text": "タスク切り替え 面倒 min_faves:30 lang:ja -広告",
+      "supportTerms": [
+        "コンテキストスイッチ",
+        "集中力",
+        "フロー状態",
+        "可視化"
+      ],
+      "searchTactic": "min_faves:で高い共感を得ている投稿を狙い、生の不満（面倒）を収集する。より感情的な「痛みの表現」が価値が高い。",
+      "intent": "共感度の高い直感的な不満の収集",
+      "reason": "高いエンゲージメントを持つ「面倒」という感情表現から、ユーザーが最もストレスを感じているトリガーポイントを特定できるため。"
+    },
+    {
+      "platform": "x",
+      "text": "情報断片化 困る min_faves:20 lang:ja -PR",
+      "supportTerms": [
+        "情報散逸",
+        "情報ハブ",
+        "一元管理",
+        "検索疲労"
+      ],
+      "searchTactic": "min_faves:と痛み語を組み合わせることで、単なる情報提供ではなく「今すぐ解決したい」というSOSサインを拾い上げる。仕組み提案よりも、体験談の投稿を重視する。",
+      "intent": "情報の散在化によるフラストレーションの捕捉",
+      "reason": "情報決定の負荷軽減の本質は「情報を見つける手間」にあるため、この点の「困る」という感情を追うことで、情報管理レイヤーの課題を特定できる。"
+    },
+    {
+      "platform": "x",
+      "text": "小規模労務管理 手間 助けて min_faves:25 lang:ja -求人",
+      "supportTerms": [
+        "労務記録",
+        "マニュアル",
+        "属人化防止",
+        "システム連携"
+      ],
+      "searchTactic": "「助けて」といった直接的なSOSワードを使い、最も切羽詰まっているユーザーの生の声を拾う。これは「代替ツールへの切実なニーズ」に直結する。",
+      "intent": "緊急性の高い、実務上の運用困難の把握",
+      "reason": "労務管理は特に属人化しやすく、運用負荷が高いテーマ。具体的な「手間」に関する助けを求める投稿は、解決策（SaaSなど）への感度が非常に高い層を示すため。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://x.com/genspark_japan/status/1983482759923585048",
+      "quote": "🚀 Gensparkがさらに進化！新機能「Genspark ハブ」が登場！ \n関連ファイルもタスクも、これ1ヶ所にスッキリ集約。\nハブ内のタスクはすべて同じコンテキストを共有します。 Gensparkがあなたのファイル、過去の作業履歴、カスタム指示を自動的に参照。\n面倒なコンテキストの切り替えはもう不要です！\n\nあなたの作業を整理し、一気に効率化します。\n👇今すぐGenspark ハブをお試しください：\nhttps://genspark.ai/hub",
+      "sourceType": "x",
+      "author": "",
+      "discoveredAt": "2026-04-06T10:20",
+      "publishedAt": "2026-04-06T10:20",
+      "notes": "",
+      "id": "evidence_1775438443432_7tt2cv"
+    }
+  ],
+  "structuredFindings": [
+    {
+      "problem": "関連する情報（ファイル、過去の作業履歴、カスタム指示など）が複数のツールや場所（コンテキスト）に分散しすぎていること。",
+      "currentWorkaround": "ユーザーが、必要な情報を得るために、手動で複数のタブ、ファイル、過去のやり取り間を行き来しながらコンテキストを切り替えている。",
+      "affectedUser": "複数の参照元や段階的なプロセスを含む、複雑で大規模なタスクをこなすユーザー。",
+      "painSummary": "作業を進める上で、適切なコンテキストの参照が面倒であり、コンテキストの切り替え作業自体が大きな時間的・認知的コストとなっている。",
+      "evidenceIds": [
+        "evidence_1775438443432_7tt2cv"
+      ],
+      "id": "finding_1775438491093_uvu8u2"
+    }
+  ],
+  "scores": {
+    "pain": 8,
+    "frequency": 8,
+    "willingnessToPay": 8,
+    "rationale": "情報が分散しているため、コンテキスト切り替えによる認知的・時間的コストが高い。それを解決する統合機能には高い対価が支払われる。",
+    "opportunityScore": 8,
+    "signalDensity": 1
+  },
+  "decision": {
+    "result": "GO",
+    "reason": "痛み、頻度、支払い意欲が基準を満たし、機会スコアも閾値を超えている。",
+    "thresholdCheck": {
+      "opportunityScore": true,
+      "pain": true,
+      "frequency": true,
+      "willingnessToPay": true
+    }
+  },
+  "lpHypothesis": {
+    "assumedTargetUser": "複数の異なるツールや情報源を横断しながら、複雑で長期的なプロセスをこなす専門職（プロジェクトマネージャー、研究者など）。",
+    "painSummary": "タスクに必要な情報や参照元が複数の場所に散逸しすぎているため、作業を進めるたびにコンテキストを切り替える必要があり、この切り替え作業自体が大きな認知的負荷と時間的なボトルネックとなっている。",
+    "valueProposition": "あらゆる情報、関連プロセス、参照元を単一の統合ワークスペースに集約。思考の流れ（フロー）を途切れさせることなく、大規模なタスクを一貫した高い集中力で完遂できるようにする。",
+    "heroCopy": "情報の「探し回り」は、もう不要だ。",
+    "assumedPrice": 4900,
+    "assumedGrossMargin": 0.65,
+    "editablePrice": 4900,
+    "editableGrossMargin": 0.65,
+    "targetCv": 30,
+    "testBudget": 10000,
+    "scenarios": [
+      {
+        "cvr": 3,
+        "requiredClicks": 1000,
+        "allowableCpc": 10,
+        "cpa": 333.33,
+        "monthlyRevenue": 147000,
+        "grossProfit": 95550
+      },
+      {
+        "cvr": 5,
+        "requiredClicks": 600,
+        "allowableCpc": 16.67,
+        "cpa": 333.33,
+        "monthlyRevenue": 147000,
+        "grossProfit": 95550
+      },
+      {
+        "cvr": 10,
+        "requiredClicks": 300,
+        "allowableCpc": 33.33,
+        "cpa": 333.33,
+        "monthlyRevenue": 147000,
+        "grossProfit": 95550
+      }
+    ]
+  }
+}

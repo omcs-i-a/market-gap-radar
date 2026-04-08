@@ -1,0 +1,60 @@
+{
+  "id": "session_1775616018857_oz0uda",
+  "status": "theme-selected",
+  "createdAt": "2026-04-08T02:40:18.857Z",
+  "updatedAt": "2026-04-08T03:12:21.035Z",
+  "generationMode": "fast",
+  "theme": {
+    "label": "世界市場の不明瞭さ",
+    "source": "seed"
+  },
+  "themeSuggestions": [
+    {
+      "label": "グローバル市場調査",
+      "category": "related",
+      "reason": "世界市場の不明瞭さを深掘りするため"
+    },
+    {
+      "label": "地域差異と統合",
+      "category": "adjacent",
+      "reason": "異なる地域でのビジネス戦略の違いを探求するため"
+    },
+    {
+      "label": "トレンド分析と適応",
+      "category": "pain-focused",
+      "reason": "世界市場で変化するトレンドに対応するため"
+    },
+    {
+      "label": "法律と規制",
+      "category": "segment-specific",
+      "reason": "各国の法的環境や規制がビジネスに与える影響を理解するため"
+    },
+    {
+      "label": "消費者行動分析",
+      "category": "adjacent",
+      "reason": "世界中の消費者の行動パターンを比較し、その違いを探求するため"
+    },
+    {
+      "label": "多文化コミュニケーション",
+      "category": "pain-focused",
+      "reason": "異なる文化間でのコミュニケーションの難しさと効果的な方法を探求するため"
+    }
+  ],
+  "selectedThemeSuggestion": {
+    "label": "トレンド分析と適応",
+    "category": "pain-focused",
+    "reason": "世界市場で変化するトレンドに対応するため"
+  },
+  "queryNote": "",
+  "queries": [],
+  "evidence": [],
+  "cleansedEvidence": null,
+  "structuredFindings": [],
+  "jobsToBeDone": [],
+  "causalHypotheses": [],
+  "scores": null,
+  "decision": null,
+  "valueProposition": null,
+  "lpHypothesis": null,
+  "marketFeedback": null
+}
